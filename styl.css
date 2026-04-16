@@ -1,0 +1,70 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+* {
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+}
+
+header, nav, footer {
+    color: white;
+    padding: 2px;
+}
+
+header, footer {
+    background-color: DarkGreen;
+}
+
+nav {
+    background-color: ForestGreen;
+}
+
+main {
+    display: flex;
+    flex: 1;
+}
+
+section {
+    background-color: LightGreen;
+    width: 33.3%;
+    padding-top: 10px;
+    overflow: auto;
+    flex: 1;
+}
+
+h2 {
+    width: 33%;
+    display: inline-block;
+}
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: auto;
+}
+
+table, th, td {
+    border: 1px solid DarkGreen;
+    border-collapse: collapse;
+}
+
+th, td {
+    height: 50px;
+    width: 100px;
+}
+
+main section:nth-child(2) img {
+    width: 95%;
+    border-radius: 8px;
+}
+
+main section:first-child tr:hover {
+    background-color: ForestGreen;
+}
